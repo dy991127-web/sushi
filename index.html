@@ -91,6 +91,29 @@
       margin-bottom: 14px;
       background: #ece7f7;
     }
+    .play {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: none;
+      cursor: pointer;
+      margin-bottom: 14px;
+    }
+    .play .album { margin-bottom: 0; }
+    .badge {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      width: 40px;
+      height: 40px;
+      line-height: 40px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.65);
+      color: #fff;
+    }
+    .play[aria-pressed="true"] .album { outline: 4px solid #7b5cd6; }
     .meta { color: #888; font-size: 0.85rem; margin-bottom: 8px; }
     footer { text-align: center; padding: 24px; color: #888; font-size: 0.9rem; }
   </style>
@@ -171,39 +194,64 @@
 
     <section>
       <h2>대표곡</h2>
+      <p class="meta" id="play-status" role="status">앨범 자켓을 누르면 30초 미리듣기가 재생돼요.</p>
       <div class="cards">
         <article class="card">
-          <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c9/84/6e/c9846ea7-c780-70da-e98b-d051615be37f/738676858525.jpg/600x600bb.jpg" alt="O.O 앨범 자켓" width="600" height="600" loading="lazy">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/9b/0b/7c9b0b47-6fe5-864a-c482-50e01b06c604/mzaf_16795463456215461962.plus.aac.p.m4a" aria-label="O.O 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c9/84/6e/c9846ea7-c780-70da-e98b-d051615be37f/738676858525.jpg/600x600bb.jpg" alt="O.O 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
           <h3>O.O</h3>
           <p class="meta">2022 · AD MARE</p>
           <p>엔믹스의 시작을 알린 데뷔곡이에요.</p>
         </article>
         <article class="card">
-          <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6f/db/b4/6fdbb4af-0729-bd45-befe-9a67e7596311/738676860016.jpg/600x600bb.jpg" alt="DICE 앨범 자켓" width="600" height="600" loading="lazy">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/27/02/a3270250-c8c0-0619-2f58-b9cc78160a68/mzaf_158087934272308642.plus.aac.p.m4a" aria-label="DICE 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6f/db/b4/6fdbb4af-0729-bd45-befe-9a67e7596311/738676860016.jpg/600x600bb.jpg" alt="DICE 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
           <h3>DICE</h3>
           <p class="meta">2022 · ENTWURF</p>
           <p>두 번째 싱글 앨범 ENTWURF의 타이틀곡이에요.</p>
         </article>
         <article class="card">
-          <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/6a/00/716a004b-30cb-c898-0165-abb34759b9b8/738676860504.jpg/600x600bb.jpg" alt="Love Me Like This 앨범 자켓" width="600" height="600" loading="lazy">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/93/71/2c93718b-3a3d-ba14-a610-261f1fdb1e20/mzaf_15356378892966252460.plus.aac.p.m4a" aria-label="Love Me Like This 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/6a/00/716a004b-30cb-c898-0165-abb34759b9b8/738676860504.jpg/600x600bb.jpg" alt="Love Me Like This 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
           <h3>Love Me Like This</h3>
           <p class="meta">2023 · expérgo</p>
           <p>첫 번째 미니 앨범 expérgo의 타이틀곡이에요.</p>
         </article>
         <article class="card">
-          <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/67/42/58674202-0971-b51e-df73-b5695cfadd6e/8809928950259_Cover.jpg/600x600bb.jpg" alt="DASH 앨범 자켓" width="600" height="600" loading="lazy">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/8f/15/948f15ca-29bf-5632-61d2-a15413a81213/mzaf_5420449559043797713.plus.aac.p.m4a" aria-label="DASH 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/67/42/58674202-0971-b51e-df73-b5695cfadd6e/8809928950259_Cover.jpg/600x600bb.jpg" alt="DASH 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
           <h3>DASH</h3>
           <p class="meta">2024 · Fe3O4: BREAK</p>
           <p>Fe3O4 시리즈의 문을 연 앨범의 타이틀곡이에요.</p>
         </article>
         <article class="card">
-          <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/5d/54/a75d54db-b997-d410-b6dd-25f7e766392a/8809928955148_Cover.jpg/600x600bb.jpg" alt="Blue Valentine 앨범 자켓" width="600" height="600" loading="lazy">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/59/35/1f59352b-302e-2631-6959-5a9b44251e4e/mzaf_17173132131021232743.plus.aac.p.m4a" aria-label="Blue Valentine 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/5d/54/a75d54db-b997-d410-b6dd-25f7e766392a/8809928955148_Cover.jpg/600x600bb.jpg" alt="Blue Valentine 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
           <h3>Blue Valentine</h3>
           <p class="meta">2025 · Blue Valentine</p>
           <p>첫 번째 정규 앨범의 타이틀곡이에요.</p>
         </article>
+        <article class="card">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/56/9a/06569a82-fced-ad65-039c-ebc578a8b826/mzaf_12828197655391223632.plus.aac.p.m4a" aria-label="Heavy Serenade 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/4b/ad/d44bad0b-9d7b-f68c-f6d7-3eca7036036d/8809928958262_Cover.jpg/600x600bb.jpg" alt="Heavy Serenade 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
+          <h3>Heavy Serenade</h3>
+          <p class="meta">2026 · Heavy Serenade</p>
+          <p>앨범과 이름이 같은 타이틀곡이에요.</p>
+        </article>
       </div>
-      <p class="meta">앨범 자켓 이미지 출처: Apple Music</p>
+      <p class="meta">앨범 자켓·미리듣기 출처: Apple Music</p>
     </section>
   </main>
 
@@ -213,7 +261,49 @@
   <script>
     const tabs = document.querySelectorAll('[role="tab"]');
 
+    const player = new Audio();
+    const status = document.getElementById('play-status');
+    const guide = status.textContent;
+    let playing = null;
+
+    function setPlaying(button) {
+      if (playing) {
+        playing.setAttribute('aria-pressed', 'false');
+        playing.querySelector('.badge').textContent = '▶';
+      }
+      playing = button;
+      if (playing) {
+        playing.setAttribute('aria-pressed', 'true');
+        playing.querySelector('.badge').textContent = '■';
+      }
+    }
+
+    function stopPreview() {
+      player.pause();
+      setPlaying(null);
+    }
+
+    document.querySelectorAll('.play').forEach((button) => {
+      button.addEventListener('click', () => {
+        if (button === playing) {
+          stopPreview();
+          return;
+        }
+        setPlaying(button);
+        status.textContent = guide;
+        player.src = button.dataset.preview;
+        player.play().catch((error) => {
+          if (error.name === 'AbortError') return;
+          stopPreview();
+          status.textContent = '미리듣기를 재생하지 못했어요.';
+        });
+      });
+    });
+
+    player.addEventListener('ended', () => setPlaying(null));
+
     function showTab(name) {
+      stopPreview();
       tabs.forEach((tab) => {
         const selected = tab.id === 'tab-' + name;
         tab.setAttribute('aria-selected', selected);
