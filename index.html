@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>내가 좋아하는 음식, 초밥</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      background: #fbf7f0;
+      color: #2b2b2b;
+      line-height: 1.7;
+      word-break: keep-all;
+    }
+    header {
+      background: #1f2a44;
+      color: #fff;
+      text-align: center;
+      padding: 64px 20px;
+    }
+    header .icon { font-size: 72px; }
+    header h1 { font-size: 2.2rem; margin: 8px 0; }
+    header p { color: #f4b6a0; }
+    main { max-width: 860px; margin: 0 auto; padding: 40px 20px; }
+    section { margin-bottom: 48px; }
+    h2 {
+      font-size: 1.4rem;
+      border-left: 6px solid #e8603c;
+      padding-left: 12px;
+      margin-bottom: 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .swatch {
+      width: 100px;
+      height: 56px;
+      margin: 0 auto 16px;
+      border-radius: 28px 28px 14px 14px;
+      border-bottom: 18px solid #efe9dc;
+    }
+    .salmon { background: repeating-linear-gradient(115deg, #f5825a 0 14px, #ffd0bd 14px 18px); }
+    .tuna { background: #b8303f; }
+    .shrimp { background: repeating-linear-gradient(100deg, #f7a58c 0 10px, #ffe3d8 10px 18px); }
+    .card h3 { margin-bottom: 6px; }
+    ol { padding-left: 22px; }
+    footer { text-align: center; padding: 24px; color: #888; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="icon" aria-hidden="true">🍣</div>
+    <h1>내가 좋아하는 음식, 초밥</h1>
+    <p>한 입에 담긴 작은 행복</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>초밥을 좋아하는 이유</h2>
+      <p>녹진하면서 감칠맛이 있고, 맛이 풍부한 데다 식감까지 좋아서 초밥을 좋아해요.</p>
+    </section>
+
+    <section>
+      <h2>추천 초밥 BEST 3</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="swatch salmon" aria-hidden="true"></div>
+          <h3>연어 초밥</h3>
+          <p>부드럽고 고소한 맛이 입안에서 사르르 녹아요.</p>
+        </article>
+        <article class="card">
+          <div class="swatch tuna" aria-hidden="true"></div>
+          <h3>참치 초밥</h3>
+          <p>진한 감칠맛과 깔끔한 풍미가 매력이에요.</p>
+        </article>
+        <article class="card">
+          <div class="swatch shrimp" aria-hidden="true"></div>
+          <h3>생새우 초밥</h3>
+          <p>탱글하면서도 녹진한 단맛이 좋아요.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>요즘 맛있는 초밥집</h2>
+      <article class="card">
+        <h3>재주초밥</h3>
+        <p>📍 대전 · 요즘 제가 맛있게 먹고 있는 곳이에요.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>더 맛있게 먹는 팁</h2>
+      <ol>
+        <li>담백한 흰살 생선부터 시작해 기름진 생선 순서로 먹어요.</li>
+        <li>간장은 밥보다 생선 쪽에 살짝 찍어요.</li>
+        <li>다음 초밥을 먹기 전에 생강절임으로 입안을 정리해요.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>🍵 오늘 저녁은 초밥 어때요?</footer>
+</body>
+</html>
