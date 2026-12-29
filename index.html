@@ -62,6 +62,7 @@
       z-index: 10;
       display: flex;
       justify-content: center;
+      flex-wrap: wrap;
       gap: 8px;
       padding: 12px;
       background: #fff;
@@ -81,6 +82,9 @@
     #panel-idol header { background: #3b2a6b; }
     #panel-idol header p { color: #d9c8ff; }
     #panel-idol h2 { border-color: #7b5cd6; }
+    #panel-band header { background: #1f5c4d; }
+    #panel-band header p { color: #bfeadd; }
+    #panel-band h2 { border-color: #2f9e81; }
     .album {
       display: block;
       width: 100%;
@@ -122,6 +126,7 @@
   <nav class="tabs" role="tablist" aria-label="구분">
     <button type="button" role="tab" id="tab-food" aria-controls="panel-food" aria-selected="true">🍣 좋아하는 음식</button>
     <button type="button" role="tab" id="tab-idol" aria-controls="panel-idol" aria-selected="false">🎤 좋아하는 아이돌</button>
+    <button type="button" role="tab" id="tab-band" aria-controls="panel-band" aria-selected="false">🎻 좋아하는 밴드</button>
   </nav>
 
   <div id="panel-food" role="tabpanel" aria-labelledby="tab-food">
@@ -258,12 +263,88 @@
   <footer>🎧 오늘은 엔믹스 노래 어때요?</footer>
   </div>
 
+  <div id="panel-band" role="tabpanel" aria-labelledby="tab-band" hidden>
+  <header>
+    <div class="icon" aria-hidden="true">🎻</div>
+    <h1>내가 좋아하는 밴드, 루시</h1>
+    <p>LUCY</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>루시는?</h2>
+      <p>2019년 JTBC 《슈퍼밴드》에서 결성되어 2위를 차지하고, 2020년 5월 8일 《DEAR.》로 데뷔한 4인조 밴드예요. 멤버는 신예찬, 최상엽, 조원상, 신광일이에요.</p>
+    </section>
+
+    <section>
+      <h2>내 pick 대표곡</h2>
+      <p class="meta" role="status">앨범 자켓을 누르면 30초 미리듣기가 재생돼요.</p>
+      <div class="cards">
+        <article class="card">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/fc/f7/7ffcf718-95a3-d6d3-83e4-70c591e0a0dc/mzaf_1499136766486724316.plus.aac.p.m4a" aria-label="낙화 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/bf/32/bbbf3269-45da-dad6-feb9-f9f60846ee94/191953381329.jpg/600x600bb.jpg" alt="낙화 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
+          <h3>낙화</h3>
+          <p class="meta">2024 · FROM.</p>
+        </article>
+        <article class="card">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/c3/96/12c396c9-7175-f351-4b3b-909116dbb8db/mzaf_17709926945410916352.plus.aac.p.m4a" aria-label="이미 다 알고 있었지만 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/db/e9/09dbe952-dad1-5d0f-1ae8-e8368fdd52ed/8804775269509.jpg/600x600bb.jpg" alt="이미 다 알고 있었지만 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
+          <h3>이미 다 알고 있었지만</h3>
+          <p class="meta">2022 · Childhood</p>
+        </article>
+        <article class="card">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/3f/0f/b53f0f6c-f362-1b91-80cd-ba875f11a8e4/mzaf_156731115567287673.plus.aac.p.m4a" aria-label="결국 아무것도 알 수 없었지만 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/3e/2b/c83e2b57-dc2b-24f2-209d-b10c628a7ce3/8804775223884.jpg/600x600bb.jpg" alt="결국 아무것도 알 수 없었지만 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
+          <h3>결국 아무것도 알 수 없었지만</h3>
+          <p class="meta">2021 · BLUE</p>
+        </article>
+        <article class="card">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/c8/70/91c8706f-d24d-c876-75e1-6858617acbff/mzaf_14249450081778991159.plus.aac.p.m4a" aria-label="아마 괜찮을 너에게 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/b9/8a/7bb98a9f-4eca-5538-465a-556342fde276/191953595610.jpg/600x600bb.jpg" alt="아마 괜찮을 너에게 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
+          <h3>아마 괜찮을 너에게</h3>
+          <p class="meta">2026 · 다시!</p>
+        </article>
+        <article class="card">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/26/f3/5c26f381-4717-3a2d-a39b-7add0d4bd3c6/mzaf_16372786477497436856.plus.aac.p.m4a" aria-label="히어로 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/8d/2f/f48d2f50-2079-8260-2953-2a3b66bc4d87/8804775157707.jpg/600x600bb.jpg" alt="히어로 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
+          <h3>히어로</h3>
+          <p class="meta">2021 · INSIDE</p>
+        </article>
+        <article class="card">
+          <button type="button" class="play" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/a3/6f/dea36fa0-5feb-d0d5-d868-e6d4ea16cd78/mzaf_12499156515004792025.plus.aac.p.m4a" aria-label="발아 미리듣기" aria-pressed="false">
+            <img class="album" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/4c/9e/484c9ea2-7847-508c-a90c-07dd018200c3/191953539218.jpg/600x600bb.jpg" alt="발아 앨범 자켓" width="600" height="600" loading="lazy">
+            <span class="badge" aria-hidden="true">▶</span>
+          </button>
+          <h3>발아</h3>
+          <p class="meta">2026 · Childish</p>
+        </article>
+      </div>
+      <p class="meta">앨범 자켓·미리듣기 출처: Apple Music</p>
+    </section>
+
+    <section>
+      <h2>일부러 뺀 곡</h2>
+      <p>'개화', '아니 근데 진짜'는 너무 국룰 노래라서 제외했어요.</p>
+    </section>
+  </main>
+
+  <footer>🎧 오늘은 루시 노래 어때요?</footer>
+  </div>
+
   <script>
     const tabs = document.querySelectorAll('[role="tab"]');
 
     const player = new Audio();
-    const status = document.getElementById('play-status');
-    const guide = status.textContent;
     let playing = null;
 
     function setPlaying(button) {
@@ -290,7 +371,8 @@
           return;
         }
         setPlaying(button);
-        status.textContent = guide;
+        const status = button.closest('section').querySelector('[role="status"]');
+        status.textContent = '앨범 자켓을 누르면 30초 미리듣기가 재생돼요.';
         player.src = button.dataset.preview;
         player.play().catch((error) => {
           if (error.name === 'AbortError') return;
@@ -320,7 +402,8 @@
       });
     });
 
-    if (location.hash === '#idol') showTab('idol');
+    const start = location.hash.slice(1);
+    if (start === 'idol' || start === 'band') showTab(start);
   </script>
 </body>
 </html>
